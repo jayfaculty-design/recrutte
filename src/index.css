@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-russian-violet: #190933;
+  --color-ultra-violet: #665687;
+  --color-africa-violet: #b084cc;
+  --color-aquamarine: #acfcd9;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-style: normal;
+  color: #333;
+  background-color: #f0f0f0;
+  scroll-behavior: smooth;
+}
+.faq-content {
+  display: none;
+}
+.faq-content.show {
+  display: block;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
